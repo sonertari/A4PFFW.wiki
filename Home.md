@@ -1,4 +1,4 @@
-##Here are a couple of screenshots of A4PFFW:
+## Here are a couple of screenshots of A4PFFW:
 
 ![A4PffwMenu](https://github.com/sonertari/A4PFFW/blob/master/screenshots/A4PffwMenu.png)
 
@@ -23,6 +23,8 @@
 ![A4PffwMenu_Turkish](https://github.com/sonertari/A4PFFW/blob/master/screenshots/A4PffwMenu_Turkish.png)
 
 ![A4PffwLogsArchives_Turkish](https://github.com/sonertari/A4PFFW/blob/master/screenshots/A4PffwLogsArchives_Turkish.png)
+
+![A4PffwNotificationDetails](https://github.com/sonertari/A4PFFW/blob/master/screenshots/A4PffwNotificationDetails.png)
 
 ![A4PffwLogin](https://github.com/sonertari/A4PFFW/blob/master/screenshots/A4PffwLogin.png)
 
